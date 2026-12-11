@@ -1,6 +1,6 @@
 # Projeto Pokedex
 
-Esse é um projeto de estudo, com o objetivo de fazer uma pokedex, usando as principais tecnologias do mercado, como Vite, React, Tailwind, e TypeScript
+Esse é um projeto de estudo com o objetivo de desenvolver uma Pokédex utilizando algumas das principais tecnologias do mercado, como Vite, React, Tailwind CSS e TypeScript.
 
-Ainda em construção...
+Ainda em desenvolvimento...
 
